@@ -1,0 +1,4 @@
+__pycache__/
+db.sqlite3
+config.json
+feedback_notifier_3000.log
